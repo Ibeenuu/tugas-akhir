@@ -1,0 +1,47 @@
+interface ProdukItem {
+  id: number;
+  image: string;
+  title: string;
+  category : string;
+  price: string;
+  fotpro1: string,
+  fotpro2: string,
+  fotpro3: string,
+  description: string;
+}
+export const produkSaya: ProdukItem[] = [
+    {
+         id: 1,
+        image: "https://static.nike.com/a/images/t_web_pdp_535_v2/f_auto,u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/dd095bdb-7853-4614-a105-5767ef0830e8/AIR+FORCE+1+GTX+VIBRAM.png",
+        title: "Air Force 1 GORE-TEX Vibram",
+        category : "Men's Shoes",
+        price: "$250",
+        fotpro1 :"https://static.nike.com/a/images/t_PDP_144_v1/f_auto,q_auto:eco/a97aaeee-e955-4d22-b1e7-cab21b246b6b/AIR+FORCE+1+GTX+VIBRAM.png",
+        fotpro2 :"https://static.nike.com/a/images/t_PDP_144_v1/f_auto,q_auto:eco/70990dd9-d79e-4f2d-8c98-dc50569ac5a6/AIR+FORCE+1+GTX+VIBRAM.png",
+        fotpro3 :"https://static.nike.com/a/images/t_PDP_144_v1/f_auto,q_auto:eco/97b48652-54ae-401e-969d-a2e799f98101/AIR+FORCE+1+GTX+VIBRAM.png",
+        description: "The AF-1 has always been a rugged shoe, but we're takin' it to the next level. The all-leather upper sits atop a waterproof GORE-TEX membrane that helps protect you against rain, sleet and snow. Beneath that you got a Vibram sole designed to help you brave every wet, slippery and cold surface. Best winter ever?",
+        
+    },
+    {
+      id: 2,
+        image: "https://static.nike.com/a/images/t_web_pdp_535_v2/f_auto,u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/bcb8e04e-945b-422d-ad23-447456d9045c/NIKE+ACG+ZEGAMA+HIKE.png",
+        title: "NACG Zegama Hike",
+        category : "Men's Hiking Shoes",
+        price: "$260",
+        fotpro1 :"https://static.nike.com/a/images/t_PDP_144_v1/f_auto,q_auto:eco/d32ab8bd-6c08-4d84-96e7-b492ec7db65e/NIKE+ACG+ZEGAMA+HIKE.png",
+        fotpro2 :"https://static.nike.com/a/images/t_PDP_144_v1/f_auto,q_auto:eco/960a426a-a5f4-49a3-87e8-3f01b5b22e44/NIKE+ACG+ZEGAMA+HIKE.png",
+        fotpro3 :"https://static.nike.com/a/images/t_PDP_144_v1/f_auto,q_auto:eco/51b9ae81-43f5-4ad4-ae9b-b2aca4c7fffb/NIKE+ACG+ZEGAMA+HIKE.png",
+        description: "A rock-solid, lightweight hiking boot built from a high-speed trail runner.",
+    },
+    {
+      id: 3,
+        image: "https://static.nike.com/a/images/t_web_pdp_535_v2/f_auto,u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/f8adf6a5-2d7a-4f9f-a15d-908109edc68a/NIKE+VOMERO+18+%28GS%29.png",
+        title: "Nike Vomero 18",
+        category : "Older Kids' Road Running Shoes",
+        price: "$160",
+        fotpro1 :"https://static.nike.com/a/images/t_PDP_144_v1/f_auto,q_auto:eco/3a40c7b6-9833-41f1-a017-1ae3249bc1f5/NIKE+VOMERO+18+%28GS%29.png",
+        fotpro2 :"https://static.nike.com/a/images/t_PDP_144_v1/f_auto,q_auto:eco/1bcc0c61-96fb-4eaf-b152-e6f320d42183/NIKE+VOMERO+18+%28GS%29.png",
+        fotpro3 :"https://static.nike.com/a/images/t_PDP_144_v1/f_auto,q_auto:eco/ac0bd446-6984-4ca7-9365-a589c5b5209e/NIKE+VOMERO+18+%28GS%29.png",
+        description: "With springy ReactX foam, the Vomero 18 gives you a comfortable, responsive ride for your daily runs. Lightweight textiles on top help your feet breathe, so you stay cool however many miles you log.",
+    },
+]
